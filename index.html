@@ -29,7 +29,7 @@ input,select,button,textarea{font:inherit;color:inherit;background:var(--bg);bor
 <label>min friendly share <input id=mf type=number value=.6 min=0 max=1 step=.05 style="width:70px"></label>
 <label>min cEDH share <input id=mn type=range min=0 max=1 step=.05 value=0 title="show only commanders with at least this share of decks in bracket 5 (also sets min friendly share to 0)"> <span id=mnv class=m>0%</span></label>
 <label>max cEDH share <input id=mc type=range min=0 max=1 step=.05 value=1 title="hide commanders whose share of decks in bracket 5 is above this"> <span id=mcv class=m>100%</span></label>
-<label>popularity pull <input id=lam type=range min=-.5 max=1 step=.1 value=.5 title="0 = ignore popularity, negative = favor obscure"> <span id=lamv class=m>.5</span></label>
+<label>popularity pull <input id=lam type=range min=-.5 max=4 step=.1 value=2 title="0 = ignore popularity, negative = favor obscure. 2 is where held-out likes ranked best against your dislikes"> <span id=lamv class=m>2</span></label>
 <label>stat weight <input id=tw type=range min=0 max=1 step=.05 value=.35 title="how much the stat chart counts in the match (0 = tags and colors only)"> <span id=twv class=m>.35</span></label>
 <label>AI axes weight <input id=ow type=range min=0 max=1 step=.05 value=.2 title="how much seven AI-judged traits (speed, combo, interaction, complexity, self-sufficiency, table impact, power) and two EDHREC bracket shares count in the match (0 = off)"> <span id=owv class=m>.2</span></label>
 <label>style <select id=ps title="only commanders whose decks play this way (only commanders with 200+ decks are labeled)"><option value="">any<option>aggro<option>midrange<option>combo<option>control<option>ramp<option>stax<option>value</select></label>
